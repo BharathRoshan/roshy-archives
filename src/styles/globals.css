@@ -3,3 +3,226 @@
 @media(max-width:1000px){.hero{padding-left:8%;padding-right:8%}.hero-art{right:8%;transform:scale(.86)}.section{padding-left:8%;padding-right:8%}.nav nav{gap:12px}.edition{display:none}.polaroid-grid{grid-template-columns:repeat(3,1fr)}.little-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.nav{height:65px;padding:0 5%}.menu-toggle{display:block}.nav nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff9f3;padding:18px 6%;box-shadow:0 12px 20px #5b3d4a14;flex-wrap:wrap}.nav nav.open{display:flex}.nav nav button{padding:8px}.hero{height:auto;min-height:760px;padding:75px 8% 65px;align-items:flex-start}.hero h1{font-size:76px}.hero-art{width:230px;height:305px;top:auto;right:13%;bottom:75px}.cover-title{font-size:45px}.cover-card{padding:17px}.cover-sun{font-size:38px;top:55px}.hero-orbit{display:none}.hero-bottom{left:8%;right:8%;font-size:7px}.hero-bottom svg{display:none}.section{padding:78px 7%}.intro-grid,.letter-wrap{grid-template-columns:1fr;gap:40px}.intro h2{font-size:44px}.note-card{max-width:390px;margin:0 auto;width:90%}.section-head{align-items:flex-start;gap:15px}.section h2{font-size:47px}.gallery-tools{margin-top:15px}.polaroid-grid{grid-template-columns:repeat(2,1fr);gap:24px 15px;margin-top:35px}.photo-wrap{height:135px}.polaroid{padding:7px 7px 12px}.polaroid-caption{font-size:15px}.gallery-foot,.map-caption{font-size:6px;gap:12px;line-height:1.5}.department-head h2{font-size:52px}.dept-grid{grid-template-columns:repeat(2,1fr);gap:10px}.dept-card{padding:16px;min-height:190px}.dept-card h3{font-size:19px}.dept-card p{font-size:10px}.approved{font-size:6px}.fact-machine{align-items:flex-start;flex-direction:column}.map-board{height:300px}.map-scribble{font-size:20px}.pin0{left:7%;top:60%}.pin1{left:43%;top:30%}.pin2{right:4%;top:59%}.map-pin b{font-size:13px}.map-pin small{font-size:6px}.map-cloud{left:28%;bottom:12%}.little-grid{grid-template-columns:repeat(2,1fr);gap:12px}.little-card{min-height:195px}.awards-grid{grid-template-columns:repeat(2,1fr);gap:10px}.award-card{padding:15px 10px;min-height:215px}.award-card h3{font-size:17px}.award-title{align-items:flex-start}.trophy{width:80px;height:80px;font-size:38px;flex-shrink:0}.trophy span{bottom:8px}.growth-line{margin-left:20px}.letter-intro h2{font-size:55px}.envelope-area{min-height:350px}.unlocked-letter{padding:35px 25px}.closing{padding-top:80px}.closing-footer{margin-top:70px}.footer{padding:16px 5%;font-size:6px}.photo-modal{grid-template-columns:1fr;max-width:460px;max-height:90vh;overflow:auto}.modal-image{min-height:220px;padding:12px}.modal-image img{max-height:270px}.modal-copy{padding:25px}.modal-copy h3{font-size:25px}.modal-controls{margin-top:20px}.time-grid{gap:6px}.time-grid div{min-width:55px;padding:10px 5px}.time-grid b{font-size:24px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Better phone experience */
+@media (max-width: 700px) {
+  html, body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .app {
+    width: 100%;
+    overflow: clip;
+  }
+
+  .hero {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 60px 7% 25px;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(62px, 17vw, 76px);
+    letter-spacing: -3px;
+  }
+
+  .hero-copy > p {
+    font-size: 14px;
+  }
+
+  .hero-art {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    align-self: center;
+    width: min(230px, 68vw);
+    height: auto;
+    aspect-ratio: 230 / 305;
+    margin: 45px auto 30px;
+    transform: none;
+  }
+
+  .hero-bottom {
+    position: static;
+    width: 100%;
+    margin-top: 20px;
+    gap: 12px;
+    line-height: 1.6;
+  }
+
+  .section {
+    padding: 65px 6%;
+  }
+
+  .section h2 {
+    font-size: clamp(36px, 10vw, 47px);
+    overflow-wrap: anywhere;
+  }
+
+  .intro h2 {
+    font-size: clamp(35px, 9vw, 44px);
+  }
+
+  .section-head {
+    flex-wrap: wrap;
+  }
+
+  .gallery-tools {
+    margin-top: 8px;
+  }
+
+  .polaroid-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 13px;
+  }
+
+  .polaroid {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .photo-wrap {
+    height: clamp(115px, 34vw, 155px);
+  }
+
+  .polaroid-caption {
+    overflow-wrap: anywhere;
+  }
+
+  .gallery-foot,
+  .map-caption {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 7px;
+  }
+
+  .dept-grid,
+  .little-grid,
+  .awards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dept-card,
+  .little-card,
+  .award-card {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .fact-machine {
+    padding: 20px;
+  }
+
+  .map-board {
+    height: 270px;
+  }
+
+  .map-pop {
+    width: min(220px, calc(100% - 30px));
+    right: 10px;
+    bottom: 10px;
+  }
+
+  .department-head,
+  .award-title {
+    gap: 15px;
+  }
+
+  .trophy {
+    flex-shrink: 0;
+  }
+
+  .growth-line {
+    margin-left: 15px;
+    padding-left: 25px;
+  }
+
+  .growth-dot {
+    left: -40px;
+  }
+
+  .letter-wrap {
+    gap: 25px;
+  }
+
+  .unlocked-letter {
+    width: 100%;
+    max-width: 100%;
+    padding: 32px 22px;
+    overflow-wrap: anywhere;
+  }
+
+  .time-grid {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .closing-footer,
+  .footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  .photo-modal {
+    width: 100%;
+    max-width: 430px;
+  }
+
+  button {
+    touch-action: manipulation;
+  }
+}
+
+/* Extra-small phones */
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 59px;
+  }
+
+  .section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .polaroid-grid {
+    gap: 18px 10px;
+  }
+
+  .polaroid {
+    padding: 6px 6px 10px;
+  }
+
+  .polaroid-caption {
+    font-size: 14px;
+  }
+
+  .dept-grid,
+  .awards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .little-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nav {
+    padding: 0 4%;
+  }
+
+  .brand {
+    font-size: 15px;
+  }
+}
