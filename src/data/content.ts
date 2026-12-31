@@ -1,35 +1,35 @@
 export const memories = [
     {
         id: 1,
-        image: '/images/memories/memory-01.jpg',
+        image: '/roshy-archives/images/memories/memory-01.jpg',
         date: '28th Feb 2026',
         description: 'The birthday girl, the special day, and a memory worth keeping forever.',
         caption: 'The One Where We Celebrate Her Birthday ❤️'
     },
     {
         id: 2,
-        image: '/images/memories/memory-02.jpg',
+        image: '/roshy-archives/images/memories/memory-02.jpg',
         date: '28th Feb 2026',
         description: 'Because even the prettiest surroundings could not compete with her.',
         caption: 'The One Where She Stole the Spotlight'
     },
     {
         id: 3,
-        image: '/images/memories/memory-03.jpg',
+        image: '/roshy-archives/images/memories/memory-03.jpg',
         date: '28th Feb 2026',
         description: 'A little cake, a lot of happiness, and one more reason to celebrate her.',
         caption: 'The One With the Birthday Cake'
     },
     {
         id: 4,
-        image: '/images/memories/memory-04.jpg',
+        image: '/roshy-archives/images/memories/memory-04.jpg',
         date: '28th July 2026',
         caption: 'The One Where Happiness Came in with flowers.',
         description: 'A little surprise, a beautiful smile, and flowers that made the moment sweeter.'
     },
     {
         id: 5,
-        image: '/images/memories/memory-05.jpg',
+        image: '/roshy-archives/images/memories/memory-05.jpg',
         date: '24th October 2026',
         caption: 'The One Where We Made it to Stand-up Comedy.',
         description: 'Some people and moments just deserve a permanent place in the archives.'
